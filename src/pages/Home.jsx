@@ -103,8 +103,9 @@ function Home() {
                                         expertise lies in full stack web
                                         development, with a strong foundation in
                                         Java, Python, JavaScript, HTML, CSS,
-                                        Node.js, and C++. I have a bachelor's
-                                        degree in computer science from
+                                        Node.js, and C++. I have 3 years of professional
+                                        software development experience and
+                                        a bachelor's degree in computer science from
                                         BYU-Idaho.
                                         <br />
                                         <br />I am currently looking for full
