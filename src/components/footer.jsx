@@ -71,7 +71,7 @@ function Footer() {
                         sx={{ mt: 2 }}
                     >
                         © {new Date().getFullYear()} Brenton Trebilcock. Created
-                        using React, Javascript, and Material UI.
+                        using React, JavaScript, and Material UI.
                     </Typography>
                 </Container>
             </Paper>
